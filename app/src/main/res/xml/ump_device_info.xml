@@ -1,5 +1,5 @@
 <devices>
-    <device name="Dexed" manufacturer="androidaudioplugin.org" product="Dexed">
+    <device name="VMPC2000XL" manufacturer="androidaudioplugin.org" product="VMPC2000XL">
         <port name="port1" />
     </device>
 </devices>
